@@ -1,7 +1,26 @@
 <?php
 
+use \DI\Bridge\Slim\Bridge;
+use \DI\Container;
+use \Slim\Views\PhpRenderer;
+
 require '../vendor/autoload.php';
 
+$view = new PhpRenderer('../views/');
+$view->setLayout('layout.php');
+
+$container = new Container;
+$container->set('view', $view);
+
+$app = Bridge::create($container);
+
+$app->get('/', function ($request, $response) {
+    $this->get('view')->render($response, 'login.php', [
+        'authorize_url' => 'https://example.com',
+    ]);
+});
+
+return;
 echo new Starsquare\Mmf\CalendarRenderer(array(
     'api' => array(
         'provider' => array(

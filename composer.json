@@ -1,19 +1,19 @@
 {
     "name": "cmbuckley/mmf-ical",
     "description": "MapMyFitness iCal exporter",
-    "version": "0.1",
-    "type": "library",
+    "version": "1.0.0-dev",
+    "type": "project",
     "keywords": ["mapmyfitness", "ical", "ics"],
-    "homepage": "http://cmbuckley.github.io/mmf-ical",
+    "homepage": "https://mmf-ical.herokuapp.com",
     "authors": [
         {
             "name": "Chris Buckley",
             "email": "chris@cmbuckley.co.uk",
-            "homepage": "http://cmbuckley.co.uk"
+            "homepage": "https://cmbuckley.co.uk"
         }
     ],
     "support": {
-        "email": "mmf-ical@starsquare.co.uk",
+        "email": "mmf-ical@cmbuckley.co.uk",
         "issues": "https://github.com/cmbuckley/mmf-ical/issues",
         "source": "https://github.com/cmbuckley/mmf-ical"
     },
@@ -21,7 +21,11 @@
         "php" : "^7 || ^8",
         "predis/predis": "^1.1",
         "league/oauth2-client": "^2.6",
-        "aura/session": "^2.1"
+        "aura/session": "^2.1",
+        "slim/slim": "^4.9",
+        "slim/php-view": "^3.1",
+        "php-di/slim-bridge": "^3.2",
+        "psr/container": "1.0.0"
     },
     "autoload": {
         "psr-4": {
